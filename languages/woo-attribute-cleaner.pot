@@ -1,0 +1,147 @@
+# WooCommerce Attribute Cleaner
+# Copyright (C) 2024 Bui Thuc Dong
+# This file is distributed under the same license as the WooCommerce Attribute Cleaner package.
+msgid ""
+msgstr ""
+"Project-Id-Version: WooCommerce Attribute Cleaner 1.0.0\n"
+"Report-Msgid-Bugs-To: https://buithucdong.com\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: Bui Thuc Dong <contact@buithucdong.com>\n"
+"Language-Team: Vietnamese\n"
+"X-Generator: WordPress POT Generator\n"
+
+#: woo-attribute-cleaner.php:100
+msgid "WooCommerce Attribute Cleaner yêu cầu %s để hoạt động."
+msgstr ""
+
+#: woo-attribute-cleaner.php:109
+msgid "WooCommerce Attribute Cleaner"
+msgstr ""
+
+#: woo-attribute-cleaner.php:110
+msgid "Attribute Cleaner"
+msgstr ""
+
+#: woo-attribute-cleaner.php:145
+msgid "Cài đặt"
+msgstr ""
+
+#: woo-attribute-cleaner.php:157
+msgid "Bạn không có quyền truy cập trang này."
+msgstr ""
+
+#: woo-attribute-cleaner.php:170
+msgid "⚠️ Cảnh báo quan trọng"
+msgstr ""
+
+#: woo-attribute-cleaner.php:172
+msgid "Công cụ này sẽ xóa TOÀN BỘ thuộc tính WooCommerce và dữ liệu liên quan"
+msgstr ""
+
+#: woo-attribute-cleaner.php:173
+msgid "Dữ liệu sẽ KHÔNG THỂ khôi phục sau khi xóa"
+msgstr ""
+
+#: woo-attribute-cleaner.php:174
+msgid "Bắt buộc phải backup database trước khi sử dụng"
+msgstr ""
+
+#: woo-attribute-cleaner.php:175
+msgid "Khuyến nghị test trên staging site trước"
+msgstr ""
+
+#: woo-attribute-cleaner.php:246
+msgid "Security check failed."
+msgstr ""
+
+#: woo-attribute-cleaner.php:258
+msgid "Invalid action."
+msgstr ""
+
+#: woo-attribute-cleaner.php:267
+msgid "Xem trước (Dry-run)"
+msgstr ""
+
+#: woo-attribute-cleaner.php:268
+msgid "Dưới đây là những gì sẽ bị xóa khi bạn thực thi:"
+msgstr ""
+
+#: woo-attribute-cleaner.php:272
+msgid "← Quay lại"
+msgstr ""
+
+#: woo-attribute-cleaner.php:281
+msgid "Kết quả thực thi"
+msgstr ""
+
+#: woo-attribute-cleaner.php:287
+msgid "← Quay lại"
+msgstr ""
+
+#: woo-attribute-cleaner.php:304
+msgid "Hành động"
+msgstr ""
+
+#: woo-attribute-cleaner.php:308
+msgid "🔍 Xem trước (Dry-run)"
+msgstr ""
+
+#: woo-attribute-cleaner.php:311
+msgid "Xem những gì sẽ bị xóa mà không thực sự xóa dữ liệu"
+msgstr ""
+
+#: woo-attribute-cleaner.php:316
+msgid "Thực thi xóa dữ liệu"
+msgstr ""
+
+#: woo-attribute-cleaner.php:320
+msgid "Tôi xác nhận đã backup database và hiểu rủi ro"
+msgstr ""
+
+#: woo-attribute-cleaner.php:326
+msgid "🗑️ XÓA NGAY"
+msgstr ""
+
+#: woo-attribute-cleaner.php:345
+msgid "Bạn có THỰC SỰ chắc chắn? Dữ liệu sẽ mất vĩnh viễn!"
+msgstr ""
+
+#: woo-attribute-cleaner.php:359
+msgid "WooCommerce không được kích hoạt."
+msgstr ""
+
+#: woo-attribute-cleaner.php:441
+msgid "Lỗi khi xóa term relationships"
+msgstr ""
+
+#: woo-attribute-cleaner.php:450
+msgid "Lỗi khi xóa termmeta"
+msgstr ""
+
+#: woo-attribute-cleaner.php:456
+msgid "Lỗi khi xóa term_taxonomy"
+msgstr ""
+
+#: woo-attribute-cleaner.php:463
+msgid "Lỗi khi xóa terms"
+msgstr ""
+
+#: woo-attribute-cleaner.php:477
+msgid "Lỗi khi xóa bảng woocommerce_attribute_taxonomies"
+msgstr ""
+
+#: woo-attribute-cleaner.php:508
+msgid "Lỗi"
+msgstr ""
+
+#: woo-attribute-cleaner.php:519
+msgid "Thành công"
+msgstr ""
+
+#: woo-attribute-cleaner.php:520
+msgid "Tất cả thuộc tính WooCommerce đã được xóa hoàn toàn."
+msgstr ""
